@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch current file",
+      "type": "codelldb",
+      "request": "launch",
+      "program": "${fileDirname}/${fileBasenameNoExtension}.out",
+      "args": [],
+      "cwd": "${fileDirname}",
+      "preLaunchTask": "Build Current C++ File",
+      "console": "externalTerminal"
+    }
+  ]
+}
